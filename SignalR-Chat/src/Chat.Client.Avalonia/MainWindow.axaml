@@ -1,0 +1,13 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        x:Class="Chat.Client.Avalonia.MainWindow"
+        Title="SignalR Chat" Width="500" Height="400">
+  <DockPanel>
+    <DockPanel DockPanel.Dock="Bottom" LastChildFill="True" Margin="8">
+      <Button x:Name="SendBtn" Content="Отправить" DockPanel.Dock="Right" Width="100"/>
+      <TextBox x:Name="MessageBox" Watermark="Сообщение" VerticalAlignment="Center"/>
+    </DockPanel>
+    <ListBox x:Name="MessagesList"/>
+  </DockPanel>
+</Window>
